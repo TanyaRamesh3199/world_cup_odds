@@ -1,0 +1,9 @@
+statsbombpy
+pandas
+openpyxl
+playwright
+scipy
+oddsharvester
+streamlit
+undetected-chromedriver
+beautifulsoup4

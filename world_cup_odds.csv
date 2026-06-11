@@ -1,0 +1,73 @@
+Date,Time,Country 1,Country 2,1 (Home Win),X (Draw),2 (Away Win)
+12 Jun,03:00,Mexico,South Africa,1.47,4.70,9.10
+12 Jun,10:00,South Korea,Czech Republic,2.76,3.13,3.04
+13 Jun,03:00,Canada,Bosnia & Herzegovina,1.92,3.62,4.73
+13 Jun,09:00,USA,Paraguay,2.05,3.64,4.28
+14 Jun,03:00,Qatar,Switzerland,16.50,6.98,1.23
+14 Jun,06:00,Brazil,Morocco,1.71,3.90,5.68
+14 Jun,09:00,Haiti,Scotland,6.40,4.36,1.59
+14 Jun,12:00,Australia,Turkey,5.45,3.89,1.80
+15 Jun,01:00,Germany,Curacao,1.09,21.00,75.00
+15 Jun,04:00,Netherlands,Japan,2.11,3.68,3.93
+15 Jun,07:00,Ivory Coast,Ecuador,3.79,2.90,2.52
+15 Jun,10:00,Sweden,Tunisia,2.00,3.52,4.40
+16 Jun,00:00,Spain,Cape Verde,1.12,13.00,40.00
+16 Jun,03:00,Belgium,Egypt,1.70,4.00,5.67
+16 Jun,06:00,Saudi Arabia,Uruguay,8.20,4.48,1.48
+16 Jun,09:00,Iran,New Zealand,1.90,3.59,4.83
+17 Jun,03:00,France,Senegal,1.51,4.50,7.45
+17 Jun,06:00,Iraq,Norway,19.00,7.49,1.23
+17 Jun,09:00,Argentina,Algeria,1.42,4.75,9.45
+17 Jun,12:00,Austria,Jordan,1.36,5.75,10.00
+18 Jun,01:00,Portugal,D.R. Congo,1.32,6.00,13.00
+18 Jun,04:00,England,Croatia,1.77,4.05,5.15
+18 Jun,07:00,Ghana,Panama,2.19,3.57,3.70
+18 Jun,10:00,Uzbekistan,Colombia,9.55,4.74,1.41
+19 Jun,00:00,Czech Republic,South Africa,2.05,3.36,4.20
+19 Jun,03:00,Switzerland,Bosnia & Herzegovina,1.67,4.15,6.20
+19 Jun,06:00,Canada,Qatar,1.35,5.31,11.00
+19 Jun,09:00,Mexico,South Korea,1.90,3.77,4.95
+20 Jun,03:00,USA,Australia,1.80,4.17,4.84
+20 Jun,06:00,Scotland,Morocco,4.25,3.35,2.10
+20 Jun,08:30,Brazil,Haiti,1.12,13.00,45.00
+20 Jun,11:00,Turkey,Paraguay,2.30,3.20,3.53
+21 Jun,01:00,Netherlands,Sweden,1.65,4.26,5.55
+21 Jun,04:00,Germany,Ivory Coast,1.57,4.62,5.60
+21 Jun,08:00,Ecuador,Curacao,1.23,8.04,17.50
+21 Jun,12:00,Tunisia,Japan,5.50,3.66,1.80
+22 Jun,00:00,Spain,Saudi Arabia,1.13,11.00,35.00
+22 Jun,03:00,Belgium,Iran,1.44,4.91,8.50
+22 Jun,06:00,Uruguay,Cape Verde,1.46,4.78,8.50
+22 Jun,09:00,New Zealand,Egypt,5.00,4.16,1.77
+23 Jun,01:00,Argentina,Austria,1.67,3.90,5.95
+23 Jun,05:00,France,Iraq,1.15,9.00,35.00
+23 Jun,08:00,Norway,Senegal,2.22,3.56,3.50
+23 Jun,11:00,Jordan,Algeria,6.56,4.40,1.53
+24 Jun,01:00,Portugal,Uzbekistan,1.28,6.73,14.00
+24 Jun,04:00,England,Ghana,1.35,5.60,11.00
+24 Jun,07:00,Panama,Croatia,7.10,4.25,1.61
+24 Jun,10:00,Colombia,D.R. Congo,1.49,4.52,8.30
+25 Jun,03:00,Bosnia & Herzegovina,Qatar,1.63,3.90,6.20
+25 Jun,03:00,Switzerland,Canada,2.17,3.38,3.58
+25 Jun,06:00,Scotland,Brazil,6.90,5.27,1.49
+25 Jun,06:00,Morocco,Haiti,1.34,5.30,11.00
+25 Jun,09:00,Czech Republic,Mexico,4.67,3.70,1.83
+25 Jun,09:00,South Africa,South Korea,4.15,3.45,1.99
+26 Jun,04:00,Curacao,Ivory Coast,15.00,7.02,1.23
+26 Jun,04:00,Ecuador,Germany,5.00,3.85,1.78
+26 Jun,07:00,Japan,Sweden,2.14,3.44,3.61
+26 Jun,07:00,Tunisia,Netherlands,6.90,4.40,1.52
+26 Jun,10:00,Paraguay,Australia,2.20,3.30,3.67
+26 Jun,10:00,Turkey,USA,2.70,3.59,2.60
+27 Jun,03:00,Norway,France,4.75,3.70,1.88
+27 Jun,03:00,Senegal,Iraq,1.45,4.84,8.50
+27 Jun,08:00,Cape Verde,Saudi Arabia,2.58,3.50,2.83
+27 Jun,08:00,Uruguay,Spain,5.32,4.00,1.68
+27 Jun,11:00,New Zealand,Belgium,12.00,6.15,1.33
+27 Jun,11:00,Egypt,Iran,2.30,3.04,3.69
+28 Jun,05:00,Croatia,Ghana,1.67,3.86,5.66
+28 Jun,05:00,Panama,England,13.00,7.04,1.30
+28 Jun,07:30,Colombia,Portugal,3.59,3.45,2.20
+28 Jun,07:30,D.R. Congo,Uzbekistan,2.34,3.53,3.10
+28 Jun,10:00,Algeria,Austria,3.92,3.20,2.25
+28 Jun,10:00,Jordan,Argentina,16.00,7.76,1.23
